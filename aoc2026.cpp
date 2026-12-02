@@ -9,9 +9,9 @@ using namespace std;
 int main()
 {
     string line;
-    ifstream inputStream("days/day1/input.txt");
+    ifstream inputStream("days/day2/input.txt");
 
-    cout << day1::part2(inputStream) << '\n';
+    cout << day2::part2(inputStream) << '\n';
 
     inputStream.close();
 
