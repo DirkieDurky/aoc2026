@@ -38,7 +38,7 @@ DerivePointerAlignment: false
 
 AccessModifierOffset: -4
 
-IndentCaseLabels: false
+IndentCaseLabels: true
 
 SpaceBeforeParens: ControlStatements
 

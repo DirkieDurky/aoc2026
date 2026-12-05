@@ -8,10 +8,10 @@ OBJ_HELPERS := $(SRC_HELPERS:.cpp=.o)
 all: $(TARGET)
 
 $(TARGET): $(SRC_ROOT) $(OBJ_DAYS) $(OBJ_HELPERS)
-	g++ $(SRC_ROOT) -o $(TARGET) $(OBJ_DAYS) $(OBJ_HELPERS)
+	g++ -g -fsanitize=address,undefined -Wall -Wextra -Wuninitialized $(SRC_ROOT) -o $(TARGET) $(OBJ_DAYS) $(OBJ_HELPERS)
 
 %.o: %.cpp
-	g++ $< -o $@ -c
+	g++ -g -fsanitize=address,undefined -Wall -Wextra -Wuninitialized $< -o $@ -c
 
 clean:
 	rm -f $(TARGET) $(OBJ_DAYS)

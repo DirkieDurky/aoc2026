@@ -1,2 +1,4 @@
 **/input.txt
 aoc2026
+**/*.o
+.vscode
